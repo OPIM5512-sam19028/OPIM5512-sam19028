@@ -1,5 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Samra 👋
 
+🎓 I am currently a MSBAPM student @ UCONN, with a strong background in mathematics/statistics and economics. I enjoy using data to better understand real-world problems, storytelling, and making meaningful decisions. 
+
+📚 This semester, I am continuing to build my skills in:
+- Git and GitHub workflows 💻
+- Data visualization techniques 📊
+- Preditive modeling and model tuning 📈
+- Web scraping and data collection techniques 🌐
+
+✨ Outside of academics, I enjoy traveling, trying new coffee shops, and recently started learning pickleball. 😊
 <!--
 **OPIM5512-sam19028/OPIM5512-sam19028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
